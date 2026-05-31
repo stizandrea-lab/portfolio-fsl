@@ -1,0 +1,247 @@
+<!DOCTYPE html><html lang="it" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>PCTO_02: ANALISI CHIMICA & QUALITÀ</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+          tailwind.config = {
+            darkMode: "class",
+            theme: {
+              extend: {
+                "colors": {
+                        "interaction-hover": "#000000",
+                        "on-primary-fixed": "#1b1b1b",
+                        "primary": "#000000",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface": "#FFFFFF",
+                        "surface-tint": "#5e5e5e",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "inverse-primary": "#c6c6c6",
+                        "surface-variant": "#e2e2e2",
+                        "on-error": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "tertiary-fixed": "#e2e2e2",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "primary-fixed": "#e2e2e2",
+                        "background": "#f9f9f9",
+                        "tertiary-container": "#1b1b1b",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#dfe0e0",
+                        "on-surface": "#1b1b1b",
+                        "border-primary": "#000000",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#000000",
+                        "on-primary-container": "#848484",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-tertiary-container": "#848484",
+                        "on-surface-variant": "#4c4546",
+                        "inverse-surface": "#303030",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-bright": "#f9f9f9",
+                        "outline-variant": "#cfc4c5",
+                        "inverse-on-surface": "#f1f1f1",
+                        "surface-container-high": "#e8e8e8",
+                        "outline": "#7e7576",
+                        "surface-container-low": "#f3f3f3",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#5d5f5f",
+                        "secondary-fixed": "#e2e2e2",
+                        "on-secondary-container": "#616363",
+                        "surface-container": "#eeeeee",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#1b1b1b",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "on-background": "#1b1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "on-secondary-fixed-variant": "#454747"
+                },
+                "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                },
+                "spacing": {
+                        "stack-md": "1.5rem",
+                        "section-padding": "4rem",
+                        "stack-sm": "0.5rem",
+                        "gutter": "0px",
+                        "stack-lg": "3rem",
+                        "margin-container": "2rem",
+                        "border-weight": "2px"
+                },
+                "fontFamily": {
+                        "headline-xl-mobile": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-lg": ["JetBrains Mono"],
+                        "data-mono": ["JetBrains Mono"],
+                        "label-caps": ["JetBrains Mono"],
+                        "headline-md": ["Inter"],
+                        "headline-xl": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["JetBrains Mono"]
+                },
+                "fontSize": {
+                        "headline-xl-mobile": ["48px", {"lineHeight": "100%", "fontWeight": "900"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "110%", "fontWeight": "800"}],
+                        "body-lg": ["18px", {"lineHeight": "150%", "fontWeight": "400"}],
+                        "data-mono": ["14px", {"lineHeight": "140%", "fontWeight": "500"}],
+                        "label-caps": ["14px", {"lineHeight": "120%", "fontWeight": "700"}],
+                        "headline-md": ["32px", {"lineHeight": "120%", "fontWeight": "700"}],
+                        "headline-xl": ["96px", {"lineHeight": "100%", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                        "headline-lg": ["48px", {"lineHeight": "110%", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "body-md": ["16px", {"lineHeight": "150%", "fontWeight": "400"}]
+                }
+              }
+            }
+          }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24
+        }
+        * { border-radius: 0 !important; }
+        .text-wrap-balance {
+            text-wrap: balance;
+        }
+      </style>
+</head>
+<body class="bg-surface text-primary antialiased min-h-screen flex selection:bg-primary selection:text-on-primary">
+<nav class="hidden md:flex flex-col h-screen w-64 border-r-border-weight border-primary fixed left-0 top-0 bg-surface z-50">
+<div class="p-stack-md border-b-border-weight border-primary">
+<h1 class="font-headline-md text-headline-md font-black text-primary">PORTFOLIO</h1>
+<p class="font-data-mono text-data-mono mt-stack-sm text-secondary">ACADEMIC_RECORDS</p>
+</div>
+<div class="flex-1 overflow-y-auto flex flex-col font-data-mono text-data-mono uppercase">
+<a class="p-stack-md flex items-center gap-4 text-primary hover:bg-interaction-hover hover:text-on-primary transition-colors duration-0 border-b-border-weight border-primary" href="index.html">
+<span class="material-symbols-outlined">home</span>
+<span class="">HOME</span>
+</a>
+<a class="p-stack-md flex items-center gap-4 text-primary hover:bg-interaction-hover hover:text-on-primary transition-colors duration-0 border-b-border-weight border-primary" href="exp1.html">
+<span class="material-symbols-outlined">terminal</span>
+<span class="">ESPERIENZA 1</span>
+</a>
+<a class="p-stack-md flex items-center gap-4 bg-primary text-on-primary font-bold border-b-border-weight border-primary cursor-crosshair" href="exp2.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">biotech</span>
+<span class="">ESPERIENZA 2</span>
+</a>
+<a class="p-stack-md flex items-center gap-4 text-primary hover:bg-interaction-hover hover:text-on-primary transition-colors duration-0 border-b-border-weight border-primary" href="exp3.html">
+<span class="material-symbols-outlined">database</span>
+<span class="">ESPERIENZA 3</span>
+</a>
+</div>
+<div class="mt-auto border-t-border-weight border-primary"></div>
+</nav>
+
+<main class="w-full md:ml-64 flex flex-col min-h-screen">
+<div class="pt-20 flex-1 flex flex-col px-margin-container pb-margin-container">
+<div class="border-border-weight border-primary grid grid-cols-1 lg:grid-cols-12 gap-gutter mt-margin-container">
+<div class="lg:col-span-12 border-b-border-weight border-primary p-stack-lg relative overflow-hidden bg-surface">
+
+<h1 class="font-headline-xl text-headline-xl uppercase mb-stack-md text-wrap-balance leading-[0.9]">
+                ANALISI CHIMICA <br>& QUALITÀ
+            </h1>
+<div class="flex flex-wrap gap-stack-md font-data-mono text-data-mono border-t-border-weight border-primary pt-stack-md uppercase">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-stack-md w-full">
+        <div class="flex flex-col">
+            <span class="font-data-mono text-data-mono text-secondary mb-2">PARTNER</span>
+            <span class="font-label-caps text-label-caps text-primary">GAPI PAINT SPA</span>
+        </div>
+        <div class="flex flex-col">
+            <span class="font-data-mono text-data-mono text-secondary mb-2">SECTOR</span>
+            <span class="font-label-caps text-label-caps text-primary">VERNICI E SMALTI</span>
+        </div>
+        <div class="flex flex-col">
+            <span class="font-data-mono text-data-mono text-secondary mb-2">PERIOD</span>
+            <span class="font-label-caps text-label-caps text-primary">2024</span>
+        </div>
+    </div>
+</div>
+</div>
+<div class="lg:col-span-5 border-r-border-weight border-primary border-b-border-weight lg:border-b-0 border-primary p-stack-md flex flex-col bg-surface">
+<div class="aspect-square border-border-weight border-primary bg-surface-variant relative overflow-hidden mb-stack-md">
+<img alt="Strumenti di laboratorio chimico" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300" src="images/immagine%20strumenti%20lab.JPEG">
+</div>
+<div class="space-y-stack-md">
+<div>
+<h3 class="font-label-caps text-label-caps border-b-border-weight border-primary pb-2 mb-2 uppercase">ATTIVITA' PRINCIPALI</h3>
+<ul class="font-body-md text-body-md space-y-2 list-none">
+<li class="flex items-start"><span>- Analisi di laboratorio: viscosità Ford, peso specifico, brillantezza (gloss).</span></li>
+<li class="flex items-start"><span>- Lettura e archiviazione schede di sicurezza (SDS).</span></li>
+<li class="flex items-start"><span>- Operazione di "taglio" e correzione tonale colorimetrica.</span></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 flex flex-col bg-surface">
+<div class="p-stack-md border-b-border-weight border-primary">
+<h3 class="font-label-caps text-label-caps mb-stack-md flex items-center uppercase">
+<span class="material-symbols-outlined mr-2">analytics</span>
+                    Technical Skill Matrix
+                </h3>
+<div class="space-y-4">
+<div>
+<div class="flex justify-between font-data-mono text-sm mb-1">
+<span class="">RIGORE SCIENTIFICO</span>
+<span class="">95%</span>
+</div>
+<div class="h-4 border-2 border-primary bg-surface-container relative overflow-hidden">
+<div class="absolute top-0 left-0 h-full bg-primary" style="width: 95%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between font-data-mono text-sm mb-1">
+<span class="">SICUREZZA IN LABORATORIO</span>
+<span class="">90%</span>
+</div>
+<div class="h-4 border-2 border-primary bg-surface-container relative overflow-hidden">
+<div class="absolute top-0 left-0 h-full bg-primary" style="width: 90%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between font-data-mono text-sm mb-1">
+<span class="">ANALISI TECNICA</span>
+<span class="">85%</span>
+</div>
+<div class="h-4 border-2 border-primary bg-surface-container relative overflow-hidden">
+<div class="absolute top-0 left-0 h-full bg-primary" style="width: 85%"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="p-stack-md flex-grow">
+<h3 class="font-headline-md text-headline-md mb-stack-md uppercase">ANALISI PCTO</h3>
+<div class="space-y-stack-md font-body-md text-body-md">
+<div class="border-l-4 border-primary pl-4">
+<span class="font-bold font-data-mono uppercase block mb-1">01. Controllo Qualità</span>
+                        Verifica sistematica dei parametri fisici degli smalti. La viscosità cinematica viene testata tramite tazze graduate, assicurando che la stesa sia uniforme e conforme agli standard industriali.
+                    </div>
+<div class="border-l-4 border-primary pl-4">
+<span class="font-bold font-data-mono uppercase block mb-1">02. Gestione Normativa</span>
+                        Interpretazione e compilazione delle Schede Dati di Sicurezza. Monitoraggio dei Pittogrammi CLP per la corretta manipolazione e stoccaggio dei composti volatili (VOC).
+                    </div>
+<div class="border-l-4 border-primary pl-4 bg-surface-variant p-4 border-2">
+<span class="font-bold font-data-mono uppercase block mb-1">03. Color Correction</span>
+                        Regolazione di precisione del colore ("taglio"). Utilizzo di software spettrofotometrici per calcolare la quantità esatta di pigmento necessaria a rientrare nella tolleranza cromatica richiesta dal cliente.
+                    </div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-12 border-t-border-weight border-primary p-stack-md bg-interaction-hover text-on-primary">
+<h3 class="font-label-caps text-label-caps mb-2 text-surface-dim uppercase">RIFLESSIONE SULL'ESPERIENZA</h3>
+<p class="font-body-lg text-body-lg max-w-4xl">
+                L'esperienza presso <strong>Gapi Paint SPA</strong> ha consolidato la mia capacità di operare in un ambiente ad alta precisione. La gestione della sicurezza e l'analisi tecnica non sono semplici compiti, ma pilastri di una produzione chimica affidabile. Il rigore scientifico applicato alla correzione tonale ha affinato la mia sensibilità tecnica nel controllo di processo.
+            </p>
+</div>
+</div>
+</div>
+</main>
+</body></html>

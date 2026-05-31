@@ -1,0 +1,176 @@
+<!DOCTYPE html><html lang="it" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Andrea Stiz - Portfolio PCTO</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "interaction-hover": "#000000",
+                        "on-primary-fixed": "#1b1b1b",
+                        "primary": "#000000",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface": "#FFFFFF",
+                        "surface-tint": "#5e5e5e",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "inverse-primary": "#c6c6c6",
+                        "surface-variant": "#e2e2e2",
+                        "on-error": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "tertiary-fixed": "#e2e2e2",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "primary-fixed": "#e2e2e2",
+                        "background": "#f9f9f9",
+                        "tertiary-container": "#1b1b1b",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#dfe0e0",
+                        "on-surface": "#1b1b1b",
+                        "border-primary": "#000000",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#000000",
+                        "on-primary-container": "#848484",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-tertiary-container": "#848484",
+                        "on-surface-variant": "#4c4546",
+                        "inverse-surface": "#303030",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-bright": "#f9f9f9",
+                        "outline-variant": "#cfc4c5",
+                        "inverse-on-surface": "#f1f1f1",
+                        "surface-container-high": "#e8e8e8",
+                        "outline": "#7e7576",
+                        "surface-container-low": "#f3f3f3",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#5d5f5f",
+                        "secondary-fixed": "#e2e2e2",
+                        "on-secondary-container": "#616363",
+                        "surface-container": "#eeeeee",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#1b1b1b",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "on-background": "#1b1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "on-secondary-fixed-variant": "#454747"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "1.5rem",
+                        "section-padding": "4rem",
+                        "stack-sm": "0.5rem",
+                        "gutter": "0px",
+                        "stack-lg": "3rem",
+                        "margin-container": "2rem",
+                        "border-weight": "2px"
+                    },
+                    "fontFamily": {
+                        "headline-xl-mobile": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-lg": ["JetBrains Mono"],
+                        "data-mono": ["JetBrains Mono"],
+                        "label-caps": ["JetBrains Mono"],
+                        "headline-md": ["Inter"],
+                        "headline-xl": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "headline-xl-mobile": ["48px", { "lineHeight": "100%", "fontWeight": "900" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "110%", "fontWeight": "800" }],
+                        "body-lg": ["18px", { "lineHeight": "150%", "fontWeight": "400" }],
+                        "data-mono": ["14px", { "lineHeight": "140%", "fontWeight": "500" }],
+                        "label-caps": ["14px", { "lineHeight": "120%", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "120%", "fontWeight": "700" }],
+                        "headline-xl": ["96px", { "lineHeight": "100%", "letterSpacing": "-0.04em", "fontWeight": "900" }],
+                        "headline-lg": ["48px", { "lineHeight": "110%", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "body-md": ["16px", { "lineHeight": "150%", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #ffffff;
+            color: #000000;
+        }
+    </style>
+</head>
+<body class="bg-surface text-primary antialiased min-h-screen flex flex-col md:flex-row">
+<nav class="hidden md:flex h-screen w-64 border-r-border-weight border-primary fixed left-0 top-0 bg-surface flex-col z-40">
+<div class="p-stack-md border-b-border-weight border-primary">
+<h1 class="font-headline-md text-headline-md font-black text-primary">PORTFOLIO</h1>
+<p class="font-data-mono text-data-mono uppercase mt-2">ACADEMIC_RECORDS</p>
+</div>
+<div class="flex-grow flex flex-col font-data-mono text-data-mono uppercase">
+<a class="p-stack-md bg-primary text-on-primary font-bold border-b-border-weight border-primary flex items-center gap-4 cursor-crosshair" href="index.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+                HOME
+            </a>
+<a class="p-stack-md text-primary hover:bg-interaction-hover hover:text-on-primary transition-colors duration-0 border-b-border-weight border-primary flex items-center gap-4" href="exp1.html">
+<span class="material-symbols-outlined">terminal</span>
+                ESPERIENZA 1
+            </a>
+<a class="p-stack-md text-primary hover:bg-interaction-hover hover:text-on-primary transition-colors duration-0 border-b-border-weight border-primary flex items-center gap-4" href="exp2.html">
+<span class="material-symbols-outlined">biotech</span>
+                ESPERIENZA 2
+            </a>
+<a class="p-stack-md text-primary hover:bg-interaction-hover hover:text-on-primary transition-colors duration-0 border-b-border-weight border-primary flex items-center gap-4" href="exp3.html">
+<span class="material-symbols-outlined">database</span>
+                ESPERIENZA 3
+            </a>
+</div>
+</nav>
+
+<main class="flex-grow md:ml-64 flex flex-col min-h-screen">
+<header class="md:hidden w-full border-b-border-weight border-primary bg-surface p-stack-md flex justify-between items-center">
+<div class="font-headline-lg-mobile text-headline-lg-mobile font-black tracking-tighter text-primary">STARK_ACADEMIA</div>
+<span class="material-symbols-outlined text-primary cursor-pointer">menu</span>
+</header>
+<div class="flex-grow pt-0 md:pt-20 flex flex-col">
+<section class="border-b-border-weight border-primary p-margin-container md:p-section-padding bg-surface">
+<div class="max-w-7xl mx-auto">
+<h1 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl uppercase text-primary mb-4 leading-none">
+                        ANDREA STIZ.
+                    </h1>
+<div class="font-data-mono text-data-mono md:font-body-lg md:text-body-lg text-primary uppercase max-w-3xl border-l-border-weight border-primary pl-4">
+                        PORTFOLIO PCTO // AS 2023-2025<br>
+                        LICEO SCIENTIFICO E. AMALDI
+                    </div>
+</div>
+</section>
+<section class="flex-grow flex flex-col lg:flex-row">
+<div class="lg:w-2/3 border-b-border-weight lg:border-b-0 lg:border-r-border-weight border-primary bg-surface flex flex-col">
+<div class="border-b-border-weight border-primary p-2 bg-primary text-on-primary font-data-mono text-data-mono flex justify-between items-center">
+<span class="">ESPERIENZE PCTO</span>
+<div class="flex gap-2">
+<div class="w-3 h-3 border-border-weight border-surface rounded-full"></div>
+<div class="w-3 h-3 border-border-weight border-surface rounded-full"></div>
+<div class="w-3 h-3 border-border-weight border-surface rounded-full"></div>
+</div>
+</div>
+<div class="p-margin-container md:p-section-padding font-body-md text-body-md text-primary flex-grow">
+<p class="mb-6">EXP 1: RIVISTA INFOSOSTENIBILE</p><div><div class="">Progetto collaborativo focalizzato sulla gestione del lavoro di squadra e sulla creazione di contenuti editoriali. L'esperienza ha unito l'indagine statistico-sociale tra i giovani alla scrittura giornalistica, affinando competenze di coordinamento, analisi dei dati e comunicazione mirata.<br><div><br></div></div><div class="">EXP 2: GAPI PAINTS SPA<div><br><div class="">Percorso di formazione in un ambiente di produzione chimica ad alta precisione. L'attività ha unito l'analisi tecnica di laboratorio (controllo qualità e correzione colore) all'applicazione rigorosa dei protocolli di sicurezza e gestione normativa.</div></div><div class=""><br></div><div class="">EXP 3: STUDIO COMMERICIALISTICO MOLTENI</div><div class=""><br></div><div class="">Attività formativa incentrata sulla digitalizzazione, organizzazione e verifica di dati contabili. L'esperienza ha permesso di sviluppare precisione e capacità di problem solving attraverso l'elaborazione di dichiarazioni fiscali, il controllo formale dei documenti e l'ottimizzazione dei processi digitali di archiviazione.<br></div><div class=""><br></div></div><div><br></div></div><p></p>
+</div>
+</div>
+<div class="lg:w-1/3 bg-surface flex flex-col">
+</div>
+</section>
+</div>
+</main>
+</body></html>
